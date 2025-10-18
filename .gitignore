@@ -1,0 +1,18 @@
+# Ignore environment files
+.env
+
+# Ignore logs and temp files
+*.log
+*.tmp
+
+# Ignore Docker and build artifacts
+vendor/
+node_modules/
+*.pid
+*.sock
+*.db
+*.sql
+
+# Ignore container volumes
+data/
+mysql-data/
